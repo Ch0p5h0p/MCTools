@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "mctools",
+  "version": "${version}",
+  "name": "MCTools",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/mctools/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.Ch0p5h0p.mctools.client.MctoolsDataGenerator"
+    ],
+    "client": [
+      "org.Ch0p5h0p.mctools.client.MctoolsClient"
+    ],
+    "main": [
+      "org.Ch0p5h0p.mctools.Mctools"
+    ]
+  },
+  "mixins": [
+    "mctools.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
